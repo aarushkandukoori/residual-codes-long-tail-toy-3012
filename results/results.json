@@ -1,0 +1,14 @@
+{
+  "codes_per_level": 8,
+  "n_train": 20000,
+  "rq_mae_L1": 0.156597,
+  "rq_mae_L2": 0.034564,
+  "rq_mae_L3": 0.007628,
+  "rq_mae_L4": 0.00273,
+  "flat_mae_L1": 0.156597,
+  "flat_mae_L2": 0.022344,
+  "flat_mae_L3": 0.003804,
+  "flat_mae_L4": 0.000669,
+  "rq_median_n_L4": 1431.0,
+  "flat_median_n_L4": 5.0
+}
